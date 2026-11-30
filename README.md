@@ -6,7 +6,7 @@ It is part of a student research project. **You don't need it to try Wheeler.** 
 
 ## Download
 
-[**Download WheelerAgent.zip**](https://github.com/YOUR-USERNAME/wheeler-agent/releases/latest/download/WheelerAgent.zip) (always the latest version)
+[**Download WheelerAgent.zip**](https://github.com/RCpelago/wheeler-agent/releases/latest/download/WheelerAgent.zip) (always the latest version)
 
 The zip holds two files: `Wheeler.Agent.exe` (about 190 MB once extracted) and a small `appsettings.json` with the website address. Right-click the zip, choose **Extract All**, and keep the folder somewhere you won't delete it.
 
@@ -38,4 +38,4 @@ The app isn't code-signed yet, so Windows may show **Windows protected your PC**
 
 ## About
 
-[Project name, school and contact email: fill this in]
+[Wheeler, STI Global City, iamrccg@gmail.com]
