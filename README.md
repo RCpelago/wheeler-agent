@@ -21,7 +21,7 @@ Get-FileHash .\WheelerAgent.zip -Algorithm SHA256
 The result should be:
 
 ```
-A6829C63B69BBD408446D2626866140F23F2EB1A4E20743E34FFA2C8EA344B7B
+3211E8823B036003C87106F1190A7C8D72DCD16B9BBF89D988EDCE9841FF86AD
 ```
 
 If it doesn't match, don't run the file. Delete it and tell us.
